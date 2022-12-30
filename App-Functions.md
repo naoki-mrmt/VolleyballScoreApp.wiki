@@ -24,6 +24,8 @@
 - アプリアイコンつくる
 - ストアスクショつくる
 - (Twitter公式アカウントつくる)
+### Design
+https://www.figma.com/file/CQDOiNhHb85rnaPqOMJCeh/AttackVScore?t=NBxW7EHlUmPFeCf4-1
 
 ## Phase2 Fuctions
 - PDF表示・書き出し(試合レポート)
