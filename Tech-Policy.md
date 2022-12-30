@@ -1,3 +1,5 @@
+- ダークモード対応はやらない
+- iOS16未満はサポートしない
 - SPMとTCAつかう
 - CI: GitHub Actions
 - GitHub publicで作る
