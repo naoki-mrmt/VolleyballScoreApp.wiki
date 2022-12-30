@@ -16,6 +16,10 @@
 - 試合結果の履歴が削除できる
 ### Tech Task
 - ライセンス表示
+- Firebase
+  - Analytics
+  - Crashlytics
+  - Performance
 - スプラッシュ用のロゴつくる
 - アプリアイコンつくる
 - ストアスクショつくる
