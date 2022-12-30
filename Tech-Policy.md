@@ -1,0 +1,3 @@
+- SPMとTCAつかう
+- CI: GitHub Actions
+- GitHub publicで作る
